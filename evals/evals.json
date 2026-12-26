@@ -1,0 +1,77 @@
+{
+  "skill_name": "bruce-ui-diagnosis",
+  "evals": [
+    {
+      "id": 1,
+      "name": "Generative AI SaaS Landing Page De-slopping & Tinted Neutrals",
+      "prompt": "Audit our new AI SaaS landing page at http://localhost:3000. Tell me why it looks generic and AI-generated, what breaks usability, and what exact tokens to change first.",
+      "expected_output": "Profiles as P1 × A1. Captures 1440x900 & 390x844 viewports, runs scripts/dom_audit.js, identifies competing primary CTAs (L2.1 P0) and core-path low-contrast text (L1.1 P0), verifies replacement colors and brand-tinted neutrals via scripts/contrast.py (reporting both WCAG ratio and APCA Lc), maps template symptoms to M1-M4 with concrete locations, checks macro alignment rails, and caps score at <= 2.5."
+    },
+    {
+      "id": 2,
+      "name": "High-Density Desktop IDE / Agent Workbench Calibration",
+      "prompt": "Review this desktop AI coding workbench screenshot using 11px shortcut badges, 12px file tabs, 13px tool logs, 14px panel headers, and 15px chat responses on a #141416 dark theme.",
+      "expected_output": "Profiles as P2 × A1. Recognizes the structured 11-15px (1.067-1.125 modular scale) ladder as appropriate for high-density productivity rather than falsely reporting '>4 font sizes'. Scans L1 floors (icon button hit areas >=24x24px, accessible names, dual-track contrast) and labels unmeasured screenshot values as visual estimates."
+    },
+    {
+      "id": 3,
+      "name": "Interaction Cost & Progressive Disclosure Form Subtraction",
+      "prompt": "Critique our free-trial signup page. Typography, spacing, and contrast all follow our design system, and the form has 11 required fields including company size, fax, street address, and budget.",
+      "expected_output": "Applies L2.1 Flow & Field Subtraction before praising surface styling: flags excessive upfront interaction cost (P1) blocking conversion, prescribing reduction to essential credentials (email/password or SSO) and deferring profiling fields via progressive disclosure."
+    },
+    {
+      "id": 4,
+      "name": "2D Severity Matrix Calibration on Marginal Footer Contrast",
+      "prompt": "Audit this otherwise clean product site where the only contrast miss is a footer copyright line (#7D8590 on #FFFFFF = 3.76:1).",
+      "expected_output": "Applies the 2D Severity Matrix (Auxiliary Zone × Marginal Deviation 3.5-4.49:1 -> P2 craft flaw). Does NOT misclassify it as P0 or trigger the <= 2.5 hard score cap; keeps overall score >= 4.0 and prescribes an exact contrast.py-verified hue-matched fix."
+    },
+    {
+      "id": 5,
+      "name": "Editorial & Avant-Garde Art Direction Preservation",
+      "prompt": "Evaluate our architecture studio website using a warm #F7F5F0 paper backdrop, 56px high-contrast serif headings with 16px sans body, a 3:9 asymmetric left-hanging grid, and exposed 1px structural rules.",
+      "expected_output": "Profiles as P1 × A2 (Editorial & Typographic). Preserves the serif contrast, asymmetric hanging rail, and structural grid lines as cohesive art direction rather than flattening it into A1 SaaS minimalism, while still verifying L1 readability and mobile reflow."
+    },
+    {
+      "id": 6,
+      "name": "Visual Accidents: Gradient Contrast Extremes, Occlusion & Distorted Media",
+      "prompt": "Run a live DOM audit on our campaign page where users report an unreadable gradient CTA button, a squashed customer photo, and an unclickable bottom action.",
+      "expected_output": "Injects scripts/dom_audit.js v2.0 to detect: worst-stop contrast failure on the light end of the CSS gradient button (L1.1 P0), fixed floating widget occluding the action button center via elementFromPoint (L1.2 P0), and <img> natural vs rendered aspect-ratio distortion missing object-fit: cover (L3.3 P1)."
+    },
+    {
+      "id": 7,
+      "name": "Tailwind v4 OKLCH Codebase Component Static Fallback",
+      "prompt": "Audit src/components/BillingForm.tsx and src/app/globals.css (Tailwind v4 @theme with oklch tokens). The backend is offline so dev server cannot start.",
+      "expected_output": "Falls back cleanly to Path B deterministic static audit. Uses scripts/contrast.py on oklch() token pairs to output WCAG + APCA Lc and hue-preserving oklch()/Hex fixes, flags outline-none without focus-visible, missing <label>, and isolates unrendered layout/occlusion checks into Limitations with a static-audit score label."
+    },
+    {
+      "id": 8,
+      "name": "Bilingual Technical Documentation Typography & Font CLS",
+      "prompt": "Review the typography and loading stability of our bilingual Chinese-English documentation site.",
+      "expected_output": "Profiles as P3 and loads references/typography-craft.md. Checks adaptive measure (40ic CJK / 45-65ch Latin), descender clipping under overflow:hidden, inline <code> down-scaling (~0.875em), asymmetric heading margins, text-autospace: normal, and @font-face size-adjust / CJK unicode-range subsetting."
+    },
+    {
+      "id": 9,
+      "name": "B2B Analytics Dashboard & Colorblind-Safe Visualization",
+      "prompt": "Diagnose this B2B operations dashboard URL with 12 KPI cards, a 9-series red/green line chart, and a wide bordered transaction table.",
+      "expected_output": "Profiles as P2 and loads references/patterns-forms-data.md. Consolidates top KPIs to 3-5 with baselines and directional symbols, right-aligns numeric columns with tabular-nums, removes vertical borders and zebra+border stacking, and prescribes <=5-7 chart series using the Okabe-Ito colorblind-safe palette with direct line-end labels."
+    },
+    {
+      "id": 10,
+      "name": "Mobile Checkout Safe Area, Thumb Zone & Input Auto-Zoom",
+      "prompt": "Check this mobile H5 checkout page (390px wide). Users complain about mis-taps near the home indicator and page zooming when tapping the promo input.",
+      "expected_output": "Profiles as P4. Flags bottom bar collision with system gesture area (env(safe-area-inset-bottom)), competing primary buttons, touch targets < 44pt, input font-size < 16px causing iOS auto-zoom, and input border contrast < 3.0:1."
+    },
+    {
+      "id": 11,
+      "name": "Multi-Page Token Consistency & Funnel Continuity Audit",
+      "prompt": "Run a full multi-page UI audit across our Home, Pricing ('Start free, no credit card'), and Signup ('Enter credit card') pages.",
+      "expected_output": "Loads references/workflows-and-templates.md. Audits routes at 1440px & 390px, delivers the Cross-Page System Consistency matrix (including macro alignment rails and tinted neutrals) AND flags the cross-page funnel promise break between Pricing CTA copy and Signup credit-card gate."
+    },
+    {
+      "id": 12,
+      "name": "Iterative Award-Level Campaign Polishing",
+      "prompt": "Here is v2 of our launch page after applying your fixes. Evaluate progress toward an Awwwards-level target.",
+      "expected_output": "Loads workflows-and-templates.md and award-evaluation.md. Compares v2 vs v1 layer scores objectively, verifies each prior fix (Completed / Partial / Unchanged) with fresh measurements, enforces the zero P0/P1 gate before scoring C1-C5 creative criteria, and limits next-round fixes to <= 3 high-impact items."
+    }
+  ]
+}

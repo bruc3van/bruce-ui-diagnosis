@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="zh-CN" style="color-scheme: dark;">
+<head>
+  <meta charset="utf-8">
+  <title>Refined Dark Baseline v2.0</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 32px;
+      background-color: transparent;
+      color: oklch(0.93 0.01 260);
+      font-family: Inter, "PingFang SC", "Microsoft YaHei", sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.25;
+      letter-spacing: -0.02em;
+      margin: 0 0 12px 0;
+    }
+    h2 {
+      font-size: 20px;
+      line-height: 1.35;
+      margin-top: 32px;
+      margin-bottom: 8px;
+    }
+    p {
+      max-width: 620px;
+      margin: 0 0 16px 0;
+      color: oklch(0.84 0.01 260);
+    }
+    p code {
+      font-family: Consolas, monospace;
+      font-size: 14px;
+    }
+    .cover-img {
+      display: block;
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-top: 16px;
+    }
+    .outer-surface {
+      border-radius: 16px;
+      padding: 8px;
+      background-color: oklch(0.22 0.01 260);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      margin-top: 24px;
+    }
+    .inner-surface {
+      border-radius: 8px;
+      padding: 16px;
+      background-color: oklch(0.26 0.01 260);
+    }
+    label {
+      display: block;
+      font-size: 14px;
+      margin-bottom: 8px;
+      color: oklch(0.90 0.01 260);
+    }
+    input[type="email"] {
+      display: block;
+      width: 100%;
+      box-sizing: border-box;
+      height: 44px;
+      padding: 8px 12px;
+      font-size: 16px;
+      color: oklch(0.95 0.01 260);
+      background-color: oklch(0.20 0.01 260);
+      border: 1px solid oklch(0.62 0.02 260);
+      border-radius: 8px;
+    }
+    .primary-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 120px;
+      height: 44px;
+      margin-top: 16px;
+      padding: 0 20px;
+      font-size: 15px;
+      font-weight: 600;
+      color: #111315;
+      background-color: oklch(0.86 0.10 250);
+      border: none;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <h1>Diagnostic Craft Workbench</h1>
+    <p>Measure visual hierarchy and perceptual contrast with deterministic tools like <code>contrast.py</code> before prescribing token edits.</p>
+
+    <h2>Workspace Configuration</h2>
+    <p>Asymmetric heading margins establish clear grouping without horizontal divider clutter.</p>
+
+    <img
+      class="cover-img"
+      alt="Properly cropped cover"
+      src="data:image/svg+xml;utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='120' viewBox='0 0 240 120'%3E%3Crect width='240' height='120' fill='%231e293b'/%3E%3C/svg%3E"
+    >
+
+    <section class="outer-surface">
+      <div class="inner-surface">
+        <label for="work-email">Work Email</label>
+        <input id="work-email" type="email" autocomplete="email" placeholder="name@example.com">
+        <button class="primary-btn" type="button">Run Audit</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

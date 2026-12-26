@@ -1,0 +1,21 @@
+{
+  "name": "bruce-ui-diagnosis",
+  "description": "Systematic UI/UX design, art direction & frontend craft diagnosis skill (v2.0) built on dual P1-P4 × A1-A4 profiling, an orthogonal 4-Layer × 12-Axis framework, WCAG 2.x + APCA dual-track contrast & OKLCH tinted-neutral engine, and browser DOM/geometry/occlusion auditing. Audits screenshots, live URLs, localhost apps, design mocks, and frontend codebases.",
+  "version": "2.0.0",
+  "author": "bruc3van@gmail.com",
+  "tags": [
+    "ui-ux",
+    "design-critique",
+    "art-direction",
+    "accessibility",
+    "wcag",
+    "apca",
+    "oklch",
+    "typography",
+    "cjk-typography",
+    "grid-system",
+    "anti-ai-slop",
+    "design-system",
+    "cross-platform"
+  ]
+}
